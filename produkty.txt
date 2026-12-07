@@ -1,1 +1,1 @@
-id_produktu;nazwa;stan_magazynowy
+id_produktu;nazwa;cena;gramatura;stan_magazynowy;opis
