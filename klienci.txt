@@ -1,1 +1,1 @@
-klient_id;imie;nazwisko;pesel_testowy
+klient_id;imie;nazwisko;pesel_testowy;email;haslo
