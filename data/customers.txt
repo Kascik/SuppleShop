@@ -1,0 +1,5 @@
+# id;imie;nazwisko;rabat_procent
+1;Jan;Kowalski;0
+2;Anna;Nowak;5
+3;Piotr;Wiśniewski;10
+4;Ewa;Zielińska;0

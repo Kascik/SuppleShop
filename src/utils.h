@@ -25,6 +25,16 @@ inline bool parseInt(const std::string &text, int &result) {
     }
 }
 
+inline bool parseDouble(const std::string &text, double &result) {
+    try {
+        std::size_t used = 0;
+        result = std::stod(text, &used);
+        return used == text.size() && std::isfinite(result);
+    } catch (...) {
+        return false;
+    }
+}
+
 inline bool validText(const std::string &text) {
     return !text.empty() && text.find(';') == std::string::npos;
 }

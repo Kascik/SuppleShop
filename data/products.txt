@@ -1,0 +1,13 @@
+# TYP;id;nazwa;cena;stan;pole1;pole2
+# PROTEIN:    pole1 = waga opakowania w g,  pole2 = porcja w g
+# VITAMIN:    pole1 = tabletek w opakowaniu, pole2 = tabletek na porcję
+# PREWORKOUT: pole1 = porcji w opakowaniu,   pole2 = kofeina w mg na porcję
+PROTEIN;1;Whey Protein Concentrate 900 g;89.99;40;900;30
+PROTEIN;2;Whey Isolate 700 g;119.99;25;700;30
+PROTEIN;3;Casein Night 900 g;99.99;18;900;30
+VITAMIN;4;Witamina D3 2000 IU;24.99;120;120;1
+VITAMIN;5;Magnez 400 mg;29.99;80;90;2
+VITAMIN;6;Witamina C 1000 mg;32.99;7;100;1
+PREWORKOUT;7;Pre-Workout Rush;79.99;30;30;200
+PREWORKOUT;8;Pre-Workout Stim-Free;74.99;14;30;0
+PREWORKOUT;9;Pre-Workout Extreme;84.99;9;30;300

@@ -1,1 +1,0 @@
-id;imie;nazwisko;data_ważności_karnetu;typ_karnetu
